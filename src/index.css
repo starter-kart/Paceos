@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-pace-900: #0a0a0c;
+  --color-pace-800: #121217;
+  --color-pace-700: #1a1a23;
+  --color-pace-600: #252530;
+  
+  --color-brand-500: #e3fc30; /* Fast bowler neon green/yellow */
+  --color-brand-600: #b8cc23;
+  --color-brand-900: #1c2005;
+
+  --color-glass: rgba(255, 255, 255, 0.03);
+  --color-glass-border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  @apply bg-pace-900 text-white font-sans antialiased selection:bg-brand-500 selection:text-black;
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(227, 252, 48, 0.04), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(255, 255, 255, 0.02), transparent 25%);
+  background-attachment: fixed;
+}
+
+.glass-card {
+  @apply bg-pace-800/80 backdrop-blur-md border border-glass-border rounded-2xl shadow-xl;
+}
+
+.glass-panel {
+  @apply bg-glass border border-glass-border rounded-xl;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-white/60;
+}
+
